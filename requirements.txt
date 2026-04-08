@@ -1,0 +1,6 @@
+Date,Product,Category,Quantity,Price,Region
+2024-01-01,Shampoo,Personal Care,10,120,South
+2024-01-02,Soap,Personal Care,20,40,North
+2024-01-03,Rice,Grocery,15,60,East
+2024-01-04,Wheat,Grocery,12,50,West
+2024-01-05,Laptop,Electronics,2,50000,South
